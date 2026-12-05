@@ -1,7 +1,9 @@
+import sys
+
 def main():
 
-    with open("puzzle_input.txt") as file:
-        program = file.read()
+    with open(sys.argv[1]) as file:
+        program = file.read().strip()
         print(calculate_distance(program))
 
 
@@ -19,7 +21,7 @@ def calculate_distance(program):
     for waypoint in program:
         leg = markers[waypoint] - markers[previous]
         if leg <= 0:
-            leg += 6
+            leg += len(markers)
 
         total_distance += leg
         previous = waypoint

@@ -1,4 +1,4 @@
-from squares import count_squares
+from rotated_squares import count_squares
 
 
 def test_count_squares():

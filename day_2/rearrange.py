@@ -4,8 +4,8 @@ import sys
 def main():
 
     with open(sys.argv[1]) as file:
-            program = file.read().strip()
-            print(rearrange(program))
+        program = file.read().strip()
+        print(rearrange(program))
 
 
 def rearrange(program):
